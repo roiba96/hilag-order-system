@@ -3,9 +3,13 @@
 A mobile-first web app (Hebrew, right-to-left) that takes a small home bakery's holiday orders from
 WhatsApp chats to one clear list: what to fry, what to pack, who is coming, and who still has to pay.
 
-> This is a clean public copy made for my portfolio. It contains no real customers, orders, keys or
-> contact details. Names, phone numbers and addresses in the tests are made-up test data, and the
-> pickup town was replaced with a demo name.
+> This is a clean public copy made for my portfolio. The app code contains no real customers, orders,
+> keys or contact details. Names, phone numbers and addresses in the tests are made-up test data, and
+> the pickup town was replaced with a demo name. The season dashboard in [`analysis/`](analysis/)
+> uses the real orders, with names, phone numbers and addresses removed.
+
+**Season dashboard:** an Excel dashboard of the Hanukkah 2026 orders (Power Query, PivotTables,
+revenue by day, units and gross profit by flavor) is in [`analysis/`](analysis/).
 
 ## The problem
 
@@ -69,10 +73,11 @@ I defined the problem, made the decisions, tested and deployed; Claude Code wrot
 
 - **Built:** everything listed under "What the system does".
 - **Not built yet:** filling in an order by pasting a WhatsApp message (AI parsing; the code only has
-  a placeholder that says it isn't ready), and a season dashboard.
+  a placeholder that says it isn't ready).
 - **Tests:** 240 automated tests pass, along with lint and a production build. They include running
   all the SQL files in order on an in-memory database.
-- **Business results:** none published here. The first season is Hanukkah 2026 (December).
+- **Business results:** the first season is Hanukkah 2026 (December). A season summary, updated to
+  1 December 2026, is in the [Excel dashboard](analysis/).
 
 ## Run it yourself
 
@@ -113,5 +118,6 @@ supabase/migrations/  Later database changes, in order
 tests/                Tests for the database and the WhatsApp links
 public/icons/         App icons
 scripts/              Creates the icons
+analysis/             Excel dashboard of the Hanukkah 2026 orders
 CLAUDE.md             The working rules I gave Claude Code for this project
 ```

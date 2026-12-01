@@ -56,6 +56,8 @@ next-env.d.ts
 /backups/
 *.csv
 *.xlsx
+# the cleaned season dashboard (no names, phones or addresses) is published on purpose
+!analysis/hilag_dashboard.xlsx
 *.xls
 *.sqlite
 *.db
