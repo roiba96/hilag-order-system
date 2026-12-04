@@ -79,6 +79,11 @@ I defined the problem, made the decisions, tested and deployed; Claude Code wrot
 - **Business results:** the first season is Hanukkah 2026 (December). A season summary, updated to
   1 December 2026, is in the [Excel dashboard](analysis/).
 
+## Sales dashboard
+
+The season's Excel sales dashboard, later connected live to the system's database through Power
+Query, has its own repo: [hilag-sales-dashboard](https://github.com/roiba96/hilag-sales-dashboard).
+
 ## Run it yourself
 
 You need Node 20.9 or newer. For real data you also need a Supabase project.

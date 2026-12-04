@@ -66,3 +66,7 @@ next-env.d.ts
 
 # logs
 *.log
+
+# Excel dashboard key (secret)
+dashboard_key.txt
+dashboard_key_insert.sql
